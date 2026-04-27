@@ -1,0 +1,27 @@
+{
+  "name": "shopsphere-backend",
+  "version": "1.0.0",
+  "description": "E-commerce backend using Node.js, Express, MySQL, JWT Authentication",
+  "main": "Backend/Server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon Backend/Server.js",
+    "start": "node Backend/Server.js"
+  },
+  "keywords": ["nodejs", "express", "mysql", "jwt", "backend", "ecommerce"],
+  "author": "Karan Srivastava",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.22.2",
+    "colors": "^1.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

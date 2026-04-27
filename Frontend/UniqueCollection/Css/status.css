@@ -1,0 +1,99 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e8f5e9, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  padding: 20px;
+}
+
+/* Success Box */
+.success-box {
+  max-width: 420px;
+  margin: auto;
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Icon */
+.icon {
+  font-size: 50px;
+  color: #4CAF50;
+  margin-bottom: 10px;
+}
+
+/* Heading */
+h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Paragraph */
+p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Order Details */
+.order-details {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.order-details p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Button common */
+.btn {
+  flex: 1;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Home Button */
+.home-btn {
+  background: #2196F3;
+}
+
+/* Track Button */
+.track-btn {
+  background: #4CAF50;
+}
+
+/* Hover */
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment Page</title>
+  <link rel="stylesheet" href="Css/payment.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Select Payment Method</h2>
+
+  <form action="status.html">
+
+    <!-- COD -->
+    <input type="radio" name="payment" id="cod" required>
+    <label class="option" for="cod">Cash on Delivery</label>
+
+    <!-- Debit -->
+    <input type="radio" name="payment" id="debit">
+    <label class="option" for="debit">Debit Card</label>
+
+    <div class="card-details1">
+      <input type="text" placeholder="Card Number">
+      <input type="text" placeholder="Expiry Date (MM/YY)">
+      <input type="text" placeholder="CVV">
+    </div>
+
+    <!-- Credit -->
+    <input type="radio" name="payment" id="credit">
+    <label class="option" for="credit">Credit Card</label>
+
+    <div class="card-details2">
+      <input type="text" placeholder="Card Number">
+      <input type="text" placeholder="Expiry Date (MM/YY)">
+      <input type="text" placeholder="CVV">
+    </div>
+
+    <!-- UPI -->
+    <input type="radio" name="payment" id="upi">
+    <label class="option" for="upi">UPI Payment</label>
+
+    <div class="upi-details">
+      <input type="text" placeholder="Enter UPI ID">
+    </div>
+
+    <!-- Razorpay -->
+    <input type="radio" name="payment" id="razorpay">
+    <label class="option" for="razorpay">Razorpay</label>
+
+    <!-- <button type="submit">Proceed to Payment</button> -->
+     <button onclick="placeOrder()">Confirm Order</button>
+
+  </form>
+</div>
+<script class="src" src="/UniqueCollection/JS/payment.js"></script>
+</body>
+</html>

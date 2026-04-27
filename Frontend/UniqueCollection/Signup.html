@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="/UniqueCollection/Css/signup.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Create Account</h2>
+
+  <form action="login.html">
+
+    <input type="text" name="fullname" placeholder="Full Name" id="fullname" required>
+
+    <input type="email" name="email" placeholder="Email Address" id="email" required>
+
+    <input type="password" name="password" placeholder="Password" id="password" required>
+
+    <input type="password" name="confirmPassword" placeholder="Confirm Password" id="confirmPassword" required>
+
+    <button type="button" class="signupbtn">Sign Up</button>
+
+    <p class="login-link">
+      Already have an account? <a href="/UniqueCollection/login.html" onclick="setMode('login')">Login</a>
+    </p>
+    <p class="error" id="authError"></p>
+  </form>
+</div>
+<script src="/UniqueCollection/JS/signup.js"></script>
+</body>
+</html>

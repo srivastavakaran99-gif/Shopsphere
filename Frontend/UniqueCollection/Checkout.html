@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="Css/checkout.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Order Booking</h2>
+
+  <!-- ❌ action hata diya -->
+  <form id="checkoutForm">
+    
+    <input type="text" name="name" placeholder="Full Name" required>
+
+    <textarea name="address" placeholder="Address" required></textarea>
+
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+
+    <input type="email" name="email" placeholder="Email" required>
+
+    
+
+    <!-- <label>Aadhaar Card Photo (Required)</label>
+    <input type="file" name="aadhaar" accept="image/*" required> -->
+
+    <button type="submit">Proceed to Payment</button>
+
+  </form>
+</div>
+
+<script>
+// ================= CHECKOUT PAGE JS =================
+
+const form = document.getElementById("checkoutForm");
+
+form.addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  // ================= USER DETAILS =================
+  const userData = {
+    name: form.name.value,
+    address: form.address.value,
+    phone: form.phone.value,
+    email: form.email.value,
+  };
+
+  localStorage.setItem("userDetails", JSON.stringify(userData));
+
+  // ================= ITEMS =================
+  let orderType = localStorage.getItem("orderType");
+  let items = [];
+
+  if (orderType === "buyNow") {
+    let item = JSON.parse(localStorage.getItem("buyNowItem"));
+    if (item) items.push(item);
+
+  } else {
+    for (let i = 0; i < localStorage.length; i++) {
+      let key = localStorage.key(i);
+
+      if (key.startsWith("product_")) {
+        let item = JSON.parse(localStorage.getItem(key));
+        items.push(item);
+      }
+    }
+  }
+
+  // ================= FIX (IMPORTANT PART) =================
+  items = items.map(item => ({
+    ...item,
+    quantity: Number(item.quantity),   // ✅ FIXED (NO overwrite from userData)
+    price: Number(item.price),
+    total: Number(item.price) * Number(item.quantity)
+  }));
+
+  localStorage.setItem("checkoutItems", JSON.stringify(items));
+
+  // ================= CLEAN ORDER TYPE =================
+  localStorage.removeItem("orderType");
+
+  // ================= REDIRECT =================
+  window.location.href = "/UniqueCollection/payment.html";
+});
+</script>
+<script src="/UniqueCollection/JS/checkout.js"></script>
+</body>
+</html>

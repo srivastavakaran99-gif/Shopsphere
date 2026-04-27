@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="/UniqueCollection/Css/product.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- IMAGE SECTION -->
+  <div class="image-section">
+    <button class="arrow left" onclick="prevImage()">❮</button>
+    
+    <img id="mainImage" src="">
+    
+    <button class="arrow right" onclick="nextImage()">❯</button>
+  </div>
+
+  <!-- DETAILS SECTION -->
+  <div class="details-section">
+
+    <h2 id="productName"></h2>
+    <p id="productPrice"></p>
+
+    <p class="desc">
+      Premium quality product with modern design. Comfortable and durable for everyday use.
+    </p>
+
+    <!-- SIZE -->
+    <div class="size-section">
+      <h4>Select Size:</h4>
+      <div class="sizes">
+        <button class="size">S</button>
+        <button class="size">M</button>
+        <button class="size">L</button>
+        <button class="size">XL</button>
+      </div>
+    </div>
+
+    <!-- QUANTITY -->
+    <div class="quantity-section">
+      <h4>Quantity:</h4>
+      <select id="quantity">
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+      </select>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+      <button class="cart-btn" onclick="handleAddToCart()">Add to Cart 🛒</button>
+      <button class="buy-btn" onclick="buyNow()">Buy Now ⚡</button>
+    </div>
+
+    <!-- EXTRA -->
+    <div class="extra">
+      <p>✔ Free Delivery</p>
+      <p>✔ 7 Days Return</p>
+      <p>✔ Cash on Delivery</p>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="/UniqueCollection/JS/product.js"></script>
+</body>
+</html>
