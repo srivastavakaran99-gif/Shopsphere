@@ -9,7 +9,7 @@ ShopSphere is a full-stack e-commerce web application built using Node.js, Expre
 
 **Frontend:**
 - HTML5
-- CSS3
+- Tailwind Css
 - JavaScript
 
 **Backend:**
@@ -20,7 +20,7 @@ ShopSphere is a full-stack e-commerce web application built using Node.js, Expre
 - MySQL
 
 **Security & Tools:**
-- JWT Authentication
+- JWT Authentication (Token use)
 - bcrypt
 - dotenv
 - helmet
