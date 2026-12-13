@@ -205,8 +205,8 @@ ShopSphere is not just a project, but a step toward mastering full stack develop
 ## 🙌 Author
 
 **Karan Srivastava**
-B.Tech CSE (Final Year)
-Roll No: 2302200109012
+B.Tech CSE 
+
 
 ---
 
